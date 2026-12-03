@@ -21,6 +21,7 @@ window.KOLPO = {
      concept: true labels it as concept work, never as a client job */
   /* Hero reel wall: short silent loops of the best moment of each ad. Tap opens the full ad. */
   reel: [
+    { title: "ONE MAN CREW", niche: { en: "Tech · Vosu.ai", bn: "টেক · Vosu.ai" }, loop: "assets/video/loop-one-man-crew.mp4", poster: "assets/img/loop-one-man-crew.jpg", video: "assets/video/one-man-crew.mp4", glow: "#4F7CFF" },
     { title: "DEWLAND", niche: { en: "Skincare", bn: "স্কিনকেয়ার" }, loop: "assets/video/loop-dewland.mp4", poster: "assets/img/loop-dewland.jpg", video: "assets/video/dewland.mp4", glow: "#F0A93E" },
     { title: "ASTRAVEL", niche: { en: "Coffee", bn: "কফি" }, loop: "assets/video/loop-astravel.mp4", poster: "assets/img/loop-astravel.jpg", video: "assets/video/astravel.mp4", glow: "#E0662E" },
     { title: "ZAHRAEL", niche: { en: "Fashion", bn: "ফ্যাশন" }, loop: "assets/video/loop-zahrael.mp4", poster: "assets/img/loop-zahrael.jpg", video: "assets/video/zahrael.mp4", glow: "#2E9B76" },
@@ -146,7 +147,7 @@ window.KOLPO = {
       hero_play: "Watch the showreel",
       hero_now: "Now showing",
       hero_sample: "Get a free sample",
-      proof_ads: "ads, 4 industries", proof_cams: "cameras or crew", proof_photo: "product photo to start",
+      proof_ads: "ads, 5 industries", proof_cams: "cameras or crew", proof_photo: "product photo to start",
       scroll_cue: "Scroll for the full films", tap_watch: "Tap to watch",
       offer_kicker: "Free sample", offer_title: "One photo in. <em>An ad out.</em>",
       offer_sub: "Drag the slider. On one side is the only thing we started with: one product image. On the other is the ad we made from it.",
@@ -181,7 +182,7 @@ window.KOLPO = {
       hero_play: "শোরিল দেখুন",
       hero_now: "এখন দেখছেন",
       hero_sample: "ফ্রি স্যাম্পল নিন",
-      proof_ads: "বিজ্ঞাপন, ৪টি ইন্ডাস্ট্রি", proof_cams: "ক্যামেরা বা ক্রু", proof_photo: "প্রোডাক্ট ছবি দিয়েই শুরু",
+      proof_ads: "বিজ্ঞাপন, ৫টি ইন্ডাস্ট্রি", proof_cams: "ক্যামেরা বা ক্রু", proof_photo: "প্রোডাক্ট ছবি দিয়েই শুরু",
       scroll_cue: "পুরো ফিল্ম দেখতে স্ক্রল করুন", tap_watch: "দেখতে ট্যাপ করুন",
       offer_kicker: "ফ্রি স্যাম্পল", offer_title: "একটি ছবি দিন। <em>বিজ্ঞাপন নিন।</em>",
       offer_sub: "স্লাইডারটি টানুন। একপাশে আমাদের শুরুর একমাত্র জিনিস: একটি প্রোডাক্টের ছবি। অন্যপাশে সেই ছবি থেকে বানানো বিজ্ঞাপন।",

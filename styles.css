@@ -308,8 +308,8 @@ html.modal-open, html.modal-open body { overflow: hidden; }
   .hero-proof { gap: 12px 22px; margin-top: 30px; }
   .hero-proof b { font-size: 32px; }
   .reel { --sp: 42%; }
-  .reel-dots { gap: 6px; flex-wrap: nowrap; }
-  .reel-dots button { padding: 8px 10px; letter-spacing: .05em; font-size: 10.5px; }
+  .reel-dots { gap: 6px; flex-wrap: wrap; justify-content: center; }
+  .reel-dots button { padding: 8px 9px; letter-spacing: .04em; font-size: 10px; }
   .offer-cta .btn { width: 100%; justify-content: center; }
   .modal-close { top: 10px; right: 10px; background: rgba(242,234,223,.92); }
 }
