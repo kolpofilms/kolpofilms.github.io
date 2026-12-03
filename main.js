@@ -284,6 +284,7 @@
     $$("[data-i18n-ph]").forEach(el => { el.placeholder = T(el.dataset.i18nPh); });
     $$("[data-i18n-from]").forEach(el => { const [, n] = el.dataset.i18nFrom.split("."); el.textContent = L(K.services?.[+n]?.t); });
     renderReel(); renderWork(); renderLists(); renderChannels(); setOfferLink();
+    observeReveals(); // after every list is drawn, so Making of / Services / Process fade in too
   };
   $("#lang").addEventListener("click", () => {
     lang = lang === "en" ? "bn" : "en";
