@@ -29,6 +29,13 @@ window.KOLPO = {
 
   work: [
     {
+      kind: "ad", concept: true, format: "9:16", length: "0:48",
+      title: "ONE MAN CREW · for Vosu.ai",
+      line: { en: "A concept ad for Vosu.ai: one creator replaces a 60-person film crew. Entry for the Vosu Creative Challenge.", bn: "Vosu.ai-এর জন্য একটি কনসেপ্ট বিজ্ঞাপন: একজন ক্রিয়েটর বদলে দেয় ৬০ জনের ফিল্ম ক্রু। Vosu Creative Challenge-এর জন্য তৈরি।" },
+      credit: { en: "Story, consistent AI characters, cars and a train, action edit, motion graphics and music, all made in Vosu", bn: "গল্প, একই এআই চরিত্র, গাড়ি ও ট্রেন, অ্যাকশন এডিট, মোশন গ্রাফিক্স ও মিউজিক, সবই Vosu-তে তৈরি" },
+      thumb: "assets/img/one-man-crew.png", video: "assets/video/one-man-crew.mp4", preview: "assets/video/loop-one-man-crew.mp4",
+    },
+    {
       kind: "ad", concept: true, format: "9:16", length: "0:20",
       title: "DEWLAND · Kakadu C Serum",
       line: { en: "A clean-beauty skincare ad for a fictional Australian brand: \"Bottled Australian sunrise.\"", bn: "একটি কাল্পনিক অস্ট্রেলিয়ান স্কিনকেয়ার ব্র্যান্ডের বিজ্ঞাপন: \"বোতলে অস্ট্রেলিয়ার সূর্যোদয়।\"" },
